@@ -1,0 +1,31 @@
+@charset "UTF-8";
+/*
+em HTMl id é = a # em CSS
+-----------------------------
+em HTML class é = a . em CSS
+*/
+
+body {
+    background-color: rgb(145, 228, 142);
+}
+#inicio {
+    text-align: center;
+    background-color: darkgreen;
+    color: antiquewhite;
+}
+
+.basico {
+    color: rgb(60, 136, 60);
+}
+
+.medio {
+    color: rgb(136, 128, 60);
+}
+
+.dificil {
+    color: rgb(136, 60, 60);
+}
+
+.titulo {
+    background-color: rgb(216, 151, 66);
+}

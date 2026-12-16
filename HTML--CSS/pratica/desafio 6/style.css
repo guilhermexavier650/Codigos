@@ -1,0 +1,22 @@
+@charset "UTF-8";
+@font-face {
+    font-family: matcha-otf;
+    src: url(matcha_world/Matcha\ World.otf) format(opentype);
+    height: normal;
+    width: normal;
+}
+
+    @font-face {
+    font-family: matcha-ttf;
+    src: url(matcha_world/Matcha\ World.ttf) format(truetype);
+    height: normal;
+    width: normal;
+}
+
+h1#principal {
+    text-align: center;
+    height: normal;
+    width: normal;
+    font-family: matcha-ttf;
+    color: rgb(233, 94, 13);
+}

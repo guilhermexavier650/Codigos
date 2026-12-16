@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+body {
+    background-image: url(Imagens/wallpaper001.jpg);
+}
+
+.quadrado {
+    border: 3px solid black;
+    height: 300px;
+    width: 300px;
+    display: inline-block;
+    border-radius: 15px;
+    background-color: gray;
+}
+/*cor solida*/
+#q1 {
+    background-color: rgb(39, 160, 154);
+}
+/*degrade*/
+#q2 {
+    background-image: linear-gradient(50deg, rgb(1, 1, 71), rgb(38, 38, 187));
+}
+/*imagens*/
+#q3 {
+    background-image: url("Imagens/pattern003.png");
+}

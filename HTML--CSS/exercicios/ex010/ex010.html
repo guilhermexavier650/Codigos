@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+    <h1>
+        Imagens dinamicas
+    </h1>
+    <p>
+        tente abrir esse site em outros depositivos ou aumente e diminua o tamanho do navegador.
+    </p>
+    <picture> <!--tem que esta em ordem do menor até o maior-->
+        <source media="(max-width: 750px)" srcset="imagens/foto-p.png" 
+        type="image/png"> <!--pequena-->
+        <source media="(max-width: 1050px)" srcset="imagens/foto-m.png" 
+        type="image/png"> <!--media-->
+        <img src="imagens/foto-g.png" alt="imagem flexivel"> <!--grande-->
+    </picture>
+    
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>modelo de caixas</title>
+    <style>
+        h1 { /*box-level*/
+            background-color: bisque;
+            height: 300px;
+            width: 300px;
+            border-width: 10px;
+            border-style: solid;
+            border-color:rgb(110, 62, 2) ;
+
+            /*para simplificar basta so clocar as menidas indo do topo ate a esquerda, como no exemplo abaixo*/
+            padding: 10px 5px 10px 5px;
+
+            margin-top: 20px;
+            margin-right: 20px;
+            margin-bottom: 40px;
+            margin-left: 20px;
+
+            outline-width: 6px;
+            outline-style: double;
+            outline-color: brown;
+        }
+
+        a { /*inline-level*/
+            border-width: 10px;
+            border-style: solid;
+            border-color: darkgreen;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>
+        Exemplo de caixa box-level
+    </h1>
+    <p>
+        paragrafos tmb sao exeplos de box level, mas os <a href="#">links sao exeplos de caixas inline-level</a>. Vamos ver como isso funciona.
+    </p>
+    
+</body>
+</html>

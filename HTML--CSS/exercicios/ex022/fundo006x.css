@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+section#conteiner {
+    height: 96vh;
+    background-color: purple;
+    padding: 10px;
+    background-image: url(Imagens/target001.png);
+    background-size: 100% 100%;
+ 
+}
+
+article#conteudo {
+    background-image: url(Imagens/target001.png);
+    background-size: 100% 100%;
+
+    width: 400px;
+    height: 200px;
+    background-color: yellow;
+    margin: auto;
+
+  
+
+    transform: translate(0%, 102%);
+}
+
+/*
+ config correta:
+
+   conteiner: 
+ position: relative;
+---------------------
+    conteudo:
+ position: absolute;
+ left: 50%;
+ top: 50%;
+*/

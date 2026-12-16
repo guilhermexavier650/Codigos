@@ -1,0 +1,43 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: gravita;
+    src: url(Gravitas_One/GravitasOne-Regular.ttf) format(truetype);
+}
+
+:root {
+    --titulo: rgb(255, 255, 255);
+}
+
+body {
+    background-color: rgb(252, 250, 250);
+    margin: 0;
+}
+
+header#inicio {
+    background-color: black;
+    padding: 50px;
+    text-align: center;
+}
+
+#ini {
+    font-family: gravita, serif;
+    color: white;
+    font-size: 80px;
+}
+
+#i {
+    color: white;
+    font-size: 20px;
+}
+
+#in {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#in:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}

@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+body {
+    background-image: url(Imagens/wallpaper004.jpg);
+}
+
+h1 {
+    text-align: center;
+    color: beige;
+    text-shadow: 2px 4px 5px black;
+}

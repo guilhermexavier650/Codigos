@@ -1,0 +1,23 @@
+@charset "utf-8";
+
+body {
+    /*escolher as fontes*/
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    /*
+    tamanho de fonte:
+    
+    medidas absolutas
+    cm, mm, in, px, pt, pc
+----------------------------------------------------------------------------
+    medidas relativas
+    em, ex, rem, vw, vh, %
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+    -OBS-
+    geralmente 16px = 1em
+    */
+    font-size: 16px;
+}
+del {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

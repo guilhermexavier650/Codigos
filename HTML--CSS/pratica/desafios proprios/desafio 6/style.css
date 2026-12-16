@@ -1,0 +1,22 @@
+mark {
+    color: rgb(247, 246, 246);
+    background-color: rgb(255, 27, 27);
+}
+body {
+    background-image: linear-gradient(45deg, #1b005e, #9c0705);
+}
+h1 {
+    color: beige;
+}
+h2 {
+    color: beige;
+}
+p {
+    color: beige;
+}
+h4 {
+    color: rgb(134, 33, 33);
+}
+a {
+    color: goldenrod;
+}
